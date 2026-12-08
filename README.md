@@ -1,4 +1,4 @@
-# Safe Stream Chat (Read-Only Overlay)
+это debug сборка для разработчиков. # Safe Stream Chat (Read-Only Overlay)
 
 Безопасный, лёгкий и автономный оверлей-чат для **Twitch** и **YouTube** трансляций поверх мобильных игр на Android.
 
